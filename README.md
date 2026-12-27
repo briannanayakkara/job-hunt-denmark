@@ -1,0 +1,75 @@
+# Job Hunt Denmark
+
+An AI helper for students and graduates looking for a job in Denmark. It works in **ChatGPT** and **Claude**, on iPad, phone and computer. You do not need to code.
+
+**What it does**
+
+1. Interviews you and turns your old CV into a profile you can reuse
+2. Checks your job alerts every morning and sends you the best matches
+3. Makes a CV and cover letter for each job you choose, in Danish or English
+4. Keeps track of what you sent and when to follow up
+
+It never invents experience, and it never sends anything for you. You always read and send it yourself.
+
+## Get started (about 20 minutes, once)
+
+You need a paid ChatGPT or Claude account, and preferably a Gmail address.
+
+| | |
+|---|---|
+| **1. Install it** | [I use ChatGPT](guides/chatgpt.md) or [I use Claude](guides/claude.md) |
+| **2. Build your profile** | Attach your old CV and write: **Set me up** |
+| **3. Turn on the morning check** | Write: **Set up my job alerts and morning check** |
+
+## Every day (about 10 minutes)
+
+1. Read the morning message and pick a job.
+2. Open a chat, attach `my-profile.md`, paste the job link or text and write: **Apply for this job**
+3. Read the CV and letter, fix what does not sound like you, and send them.
+4. Write: **I sent it**
+
+For LinkedIn jobs, copy the text of the ad into the chat. LinkedIn does not allow bots, so the AI does not open it.
+
+## Things you can write
+
+Ready-made texts to copy: **[Prompts](prompts/README.md)**. Short versions also work:
+
+| Write this | You get |
+|---|---|
+| Set me up | Your profile |
+| What's new? | Today's jobs, ranked |
+| Apply for this job | CV and cover letter |
+| I sent it | Updated application list |
+| Prepare me for the interview | Likely questions and practice |
+| Write a follow-up | A short message to the employer |
+
+Danish works too: "Søg dette job", "Lav min profil", "Hvad er der af nye job?"
+
+## Keep your data private
+
+- **Never upload your CV or profile to this GitHub page.** It is public. Keep them in your own Files, Drive or Project.
+- Never give the AI your CPR number, MitID, passport number or bank details.
+- Use a separate Gmail address for job alerts, so the AI does not need your private inbox.
+- You can choose in your ChatGPT or Claude settings whether your chats may be used for training.
+
+## Good to know
+
+- AI makes mistakes. Check names, dates and facts before you send.
+- Some ads ask you not to use AI, or to say if you did. Follow the ad.
+- If you have a residence permit or get SU, check your limits at [nyidanmark.dk](https://nyidanmark.dk) and [su.dk](https://www.su.dk).
+- This project is not connected to OpenAI, Anthropic, LinkedIn or Jobindex.
+
+## What is in here
+
+```text
+downloads/   The files you install
+guides/      Setup for ChatGPT and Claude
+prompts/     Texts to copy and paste
+examples/    A made-up student, so you can see the result
+skill/       The source of the skill
+build.py     Rebuilds downloads/ after a change in skill/
+```
+
+Want to improve it? Edit the files in `skill/`, run `python build.py`, and commit.
+
+License: [MIT](LICENSE)
