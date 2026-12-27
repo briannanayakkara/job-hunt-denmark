@@ -14,21 +14,36 @@ Attach your old CV, or write that you do not have one.
 Use job-hunt-denmark. Set me up. My old CV is attached if I have one. Ask me at most three questions at a time, and make my-profile.md at the end.
 ```
 
-### 2. Set up alerts and the morning check
+### 2. Set up alerts and the job check
 
 ```text
-Use job-hunt-denmark. My profile is attached. Help me set up job alerts on Jobindex and LinkedIn, one step at a time. Then write the text for my daily job check at 08:00.
+Use job-hunt-denmark. My profile is attached. Help me set up job alerts on Jobindex and LinkedIn, one step at a time. Then ask me how often and at what time I want new jobs, and write the text for my scheduled job check.
 ```
 
-## Every day
-
-### 3. See new jobs
+### 3. Change how often I get new jobs
 
 ```text
-Use job-hunt-denmark. My profile is attached. What's new? Rank the jobs from my alert emails. If you cannot read my email, I will paste them here.
+Use job-hunt-denmark. My profile is attached. I want new jobs (every morning / weekdays / twice a day / once a week) at (time). Give me the new text for my scheduled job check and tell me how to change it.
 ```
 
-### 4. Apply for a job
+## When you want to apply
+
+### 4. See new jobs now
+
+```text
+Use job-hunt-denmark. My profile is attached. What's new? Show the jobs from my alert emails with my match from 0 to 100. If you cannot read my email, I will paste them here.
+```
+
+### 5. Check my match for one job
+
+```text
+Use job-hunt-denmark. My profile is attached. How well do I match this job? Show the score, what fits, what I am missing, and whether you would apply.
+
+THE JOB AD:
+(paste the text or link here)
+```
+
+### 6. Apply for a job
 
 ```text
 Use job-hunt-denmark. My profile is attached. Apply for this job. Make a CV and a cover letter as Word files, and tell me what you changed and what I am missing.
@@ -37,14 +52,14 @@ THE JOB AD:
 (paste the text or link here)
 ```
 
-### 5. Make it sound like me
+### 7. Make it sound like me
 
 ```text
 The cover letter does not sound like me yet. Make it simpler and more personal. Keep every fact true. This is how I would say it:
 (write or dictate a few sentences)
 ```
 
-### 6. I sent it
+### 8. I sent it
 
 ```text
 Use job-hunt-denmark. I sent this application today. Update my-applications.csv and tell me when to follow up.
@@ -52,22 +67,22 @@ Use job-hunt-denmark. I sent this application today. Update my-applications.csv 
 
 ## After you apply
 
-### 7. Follow up
+### 9. Follow up
 
 ```text
 Use job-hunt-denmark. My application list is attached. Who should I follow up with today? Write a short message for each.
 ```
 
-### 8. Prepare for an interview
+### 10. Prepare for an interview
 
 ```text
 Use job-hunt-denmark. I have an interview. My profile, the job ad and the CV I sent are attached. Give me the likely questions, then practise with me one question at a time.
 ```
 
-### 9. Update my profile
+### 11. Update my profile
 
 ```text
-Use job-hunt-denmark. My profile is attached. Add this and give me the full new file, plus a new text for my daily job check:
+Use job-hunt-denmark. My profile is attached. Add this and give me the full new file, plus a new text for my scheduled job check:
 (write what is new)
 ```
 
