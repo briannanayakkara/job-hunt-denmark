@@ -35,7 +35,7 @@ Answer the questions. Save `my-profile.md` when you get it.
 Set up my job alerts and job check with job-hunt-denmark
 ```
 
-3. Follow the steps and choose how often you want new jobs: every morning, weekdays, twice a day or once a week. Claude can create the scheduled task for you, or you can paste the text under **Scheduled > New task**.
+3. Follow the steps. The check runs every morning at 08:00. Say so if you want another time. Claude can create the scheduled task for you, or you can paste the text under **Scheduled > New task**.
 4. In **Settings > Notifications**, turn on scheduled tasks and scheduled task emails.
 5. Run the task once to test it. You find every result under the task's **History**.
 

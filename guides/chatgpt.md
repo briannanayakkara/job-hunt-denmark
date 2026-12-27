@@ -44,7 +44,7 @@ Answer the questions. Save `my-profile.md` when you get it, and add it to the Pr
 Set up my job alerts and job check
 ```
 
-3. Follow the steps and choose how often you want new jobs: every morning, weekdays, twice a day or once a week. At the end you get a text for a scheduled task. Create it from **Scheduled**.
+3. Follow the steps. The check runs every morning at 08:00. Say so if you want another time. At the end you get a text for a scheduled task. Create it from **Scheduled**.
 4. Go to **Settings > Notifications** and choose **Push**, **Email** or both. For push on your phone, create the task in the phone app.
 5. Run it once to test it.
 
