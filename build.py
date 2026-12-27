@@ -10,7 +10,7 @@ OUT = ROOT / "downloads"
 FENCE = "~~~~"
 PLUGIN = {
     "name": "job-hunt-denmark",
-    "version": "1.0.0",  # Raise this when the skill changes
+    "version": "1.1.0",  # Raise this when the skill changes
     "description": "Find jobs in Denmark and make a CV and cover letter for each one.",
     "skills": "./skills/",
 }

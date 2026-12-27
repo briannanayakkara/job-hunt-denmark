@@ -33,7 +33,19 @@ You need a paid ChatGPT or Claude account, and nothing else. Notifications are f
 3. Read the CV and letter, fix what does not sound like you, and send them.
 4. Write: **Use job-hunt-denmark. I sent it.**
 
-For LinkedIn jobs, copy the text of the ad into the chat. LinkedIn does not allow bots, so the AI does not open it.
+For LinkedIn jobs, copy the text of the ad into the chat. Do the same for any other ad the AI cannot open.
+
+## Where the jobs come from
+
+| Site | How the AI finds jobs there |
+|---|---|
+| **LinkedIn** | From your alert emails, if you connect Gmail, or from ads you paste. The AI never opens or searches LinkedIn, because LinkedIn does not allow bots and may restrict your account |
+| **Jobindex** | From a web search, and from your alert emails if you connect Gmail. The AI cannot always open the pages |
+| **Jobnet, Jobbank, university and company pages** | From a web search |
+
+**"Not checked"** next to a job means the AI saw it in search results but could not open the page. Open the link yourself to see if the job is still open. The match score is then only an estimate.
+
+For the most jobs from LinkedIn and Jobindex, connect Gmail and turn on their free job alerts.
 
 ## Things you can write
 
