@@ -21,7 +21,10 @@ Only list a job you have really seen in an email, on a page you opened, or in pa
 - If a **must-have** is clearly missing (a licence, a finished degree, fluent Danish), the score is at most 45. Say why.
 - If the ad breaks a work limit or something under "Do not want", leave it out and say how many you left out.
 - An ad's wish list is not all must-haves. Someone who meets most of it should be encouraged to apply.
-- If information is missing, say so; do not fill the gap.
+- If information is missing, say so; do not fill the gap. If you only saw a short email and not the full ad, write "estimate" after the score.
+- 75 or more is a strong match, 50 to 74 is worth a try, under 50 is a long shot. The score shows how well the profile fits the ad. It is not the chance of getting the job; say this the first time.
+
+If they ask about one job ("How well do I match this?"), show the points for each part, what fits, what is missing, and whether you would apply.
 
 ## Show it like this
 
