@@ -1,0 +1,16 @@
+# Personal files must never reach GitHub
+my-*
+*.docx
+*.pdf
+*.jpg
+*.jpeg
+*.png
+content.json
+output/
+private/
+
+# Made-up example files are fine
+!examples/*.docx
+
+__pycache__/
+.DS_Store
