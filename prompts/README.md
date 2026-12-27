@@ -17,7 +17,13 @@ Use job-hunt-denmark. Set me up. My old CV is attached if I have one. Ask me at 
 ### 2. Set up alerts and the job check
 
 ```text
-Use job-hunt-denmark. My profile is attached. Help me set up job alerts on Jobindex and LinkedIn, one step at a time. Then set up my job check for every morning at 08:00.
+Use job-hunt-denmark. My profile is attached. Set up my job check for every morning at 08:00, with a notification in the app and without email.
+```
+
+Want LinkedIn jobs in the list too? Use this one:
+
+```text
+Use job-hunt-denmark. My profile is attached. Help me set up job alert emails from Jobindex and LinkedIn and connect my Gmail, one step at a time. Then set up my job check for every morning at 08:00.
 ```
 
 ### 3. Change how often I get new jobs
@@ -59,7 +65,13 @@ The cover letter does not sound like me yet. Make it simpler and more personal. 
 (write or dictate a few sentences)
 ```
 
-### 8. I sent it
+### 8. Draft an email to the employer
+
+```text
+Use job-hunt-denmark. Draft a short email for this job with a subject line. Do not send it. I want to: (apply by email / ask a question / follow up / say thank you)
+```
+
+### 9. I sent it
 
 ```text
 Use job-hunt-denmark. I sent this application today. Update my-applications.csv and tell me when to follow up.
@@ -67,19 +79,19 @@ Use job-hunt-denmark. I sent this application today. Update my-applications.csv 
 
 ## After you apply
 
-### 9. Follow up
+### 10. Follow up
 
 ```text
 Use job-hunt-denmark. My application list is attached. Who should I follow up with today? Write a short message for each.
 ```
 
-### 10. Prepare for an interview
+### 11. Prepare for an interview
 
 ```text
 Use job-hunt-denmark. I have an interview. My profile, the job ad and the CV I sent are attached. Give me the likely questions, then practise with me one question at a time.
 ```
 
-### 11. Update my profile
+### 12. Update my profile
 
 ```text
 Use job-hunt-denmark. My profile is attached. Add this and give me the full new file, plus a new text for my scheduled job check:
