@@ -4,13 +4,15 @@ You need a paid plan (Plus or higher). Menu names can change a little.
 
 ## 1. Install it
 
-Skill upload is not available on every personal account yet. Look for **Plugins > Skills** in the side menu. If you can add a skill there, use A. If not, use B. Both do the same job.
+Try A first. If you cannot find the upload screen, or you get an error, use B. Both do the same job.
 
-### A. Upload the skill
+### A. Add the plugin (easiest in a browser)
 
-1. Download [job-hunt-denmark.zip](../downloads/job-hunt-denmark.zip) (tap **Download raw file**). Do not unzip it.
-2. Open **Plugins > Skills**, choose **Add** or **Create**, then **Upload from your computer**.
-3. Pick the ZIP.
+1. Download [job-hunt-denmark-chatgpt.zip](../downloads/job-hunt-denmark-chatgpt.zip) (tap **Download raw file**). Do not unzip it.
+2. In ChatGPT, open **Plugins** and choose to add a new plugin. You should see a window called **New Plugin**.
+3. Tap **Choose file**, pick the ZIP, then tap **Add plugin**.
+
+Use the file with **chatgpt** in its name. The other ZIP is for Claude and gives the error "Plugin archive must contain...".
 
 ### B. Use a Project (works on iPad and phone)
 
@@ -54,6 +56,7 @@ The task cannot read files in your Project. That is why the text contains a shor
 
 | Problem | Try this |
 |---|---|
+| "Plugin archive must contain..." | You picked the Claude file. Use `job-hunt-denmark-chatgpt.zip` |
 | It forgets the rules | Check that you are inside the Project, and write "Follow job-hunt-all-in-one.md" |
 | The task cannot read Gmail | Connect Gmail again, or paste the alert email into a chat and write "What's new?" |
 | You get text and no Word file | Write "Make it as Word files with the script" |

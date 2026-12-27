@@ -6,7 +6,7 @@ You need a paid plan (Pro or higher) for the automatic job check. Menu names can
 
 Easiest in a browser at [claude.ai](https://claude.ai), also on iPad.
 
-1. Download [job-hunt-denmark.zip](../downloads/job-hunt-denmark.zip) (tap **Download raw file**). **Do not unzip it.** If your device unzips it for you, download it again in another browser.
+1. Download [job-hunt-denmark.zip](../downloads/job-hunt-denmark.zip) (tap **Download raw file**). Do not take the one with `chatgpt` in its name. **Do not unzip it.** If your device unzips it for you, download it again in another browser.
 2. In Claude, open **Settings > Capabilities** and check that **Code execution and file creation** is on.
 3. Open **Plugins** in the side menu (called **Customize** in some versions).
 4. Choose **Add**, then **Upload skill** or **Upload plugin**, and pick the ZIP.
