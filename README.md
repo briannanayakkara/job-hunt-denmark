@@ -61,6 +61,8 @@ Danish works too: "Søg dette job", "Lav min profil", "Hvad er der af nye job?"
 
 ## Good to know
 
+- **Cost:** nothing extra. It runs inside your own ChatGPT or Claude plan and uses some of your usage limit. To use less, run it on fewer days or only when you ask. See [Choose when it runs](prompts/README.md#3-choose-when-it-runs).
+- Found a job? Stop the scheduled check, because it keeps running until you do.
 - AI makes mistakes. Check names, dates and facts before you send.
 - Some ads ask you not to use AI, or to say if you did. Follow the ad.
 - If you have a residence permit or get SU, check your limits at [nyidanmark.dk](https://nyidanmark.dk) and [su.dk](https://www.su.dk).
