@@ -16,7 +16,7 @@ Status is one of: `to apply`, `sent`, `interview`, `offer`, `rejected`, `no answ
 
 **Before applying:** a short call to the contact person is normal in Denmark if they have a real question. Help them prepare two questions that the ad does not answer.
 
-**Follow-up:** write a short, friendly message of 3 to 4 lines for them to send.
+**Follow-up:** draft a short, friendly email of 3 to 4 lines for them to send. Follow part 8 in `4-apply.md`.
 
 **Interview:** use the ad and the CV that was sent. Give 8 likely questions, help them build answers from true examples in the profile, and suggest 3 questions to ask the employer. Offer a practice round, one question at a time.
 

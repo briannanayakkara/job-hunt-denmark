@@ -64,6 +64,15 @@ Then give the person:
 
 Ask them to read both out loud once, because they will be asked about it at the interview. Many employers prefer PDF. When they say they sent it, go to step 5.
 
+## 8. Draft an email (when needed)
+
+Offer this when the ad says to apply by email, or when they want to ask a question, send an unsolicited application, follow up or say thank you.
+
+- Give: **To** (only an address found in the ad or given by the person), **Subject** and **Text**, ready to copy.
+- For an application, keep it to 3 to 5 lines: which job, one reason they fit, what is attached. The cover letter is a separate file.
+- Same language as the application.
+- If Gmail is connected and they say yes, you may save it as a **draft**. Never send it. Remind them to attach the CV and cover letter, check the address, and press send themselves.
+
 ## Several jobs at once
 
 Do them one at a time, most urgent first. Each needs its own letter. Up to 5 good applications beat 20 copies.
