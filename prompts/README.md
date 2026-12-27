@@ -17,7 +17,7 @@ Use job-hunt-denmark. Set me up. My old CV is attached if I have one. Ask me at 
 ### 2. Set up alerts and the job check
 
 ```text
-Use job-hunt-denmark. My profile is attached. Help me set up job alerts on Jobindex and LinkedIn, one step at a time. Then ask me how often and at what time I want new jobs, and write the text for my scheduled job check.
+Use job-hunt-denmark. My profile is attached. Help me set up job alerts on Jobindex and LinkedIn, one step at a time. Then set up my job check for every morning at 08:00.
 ```
 
 ### 3. Change how often I get new jobs
