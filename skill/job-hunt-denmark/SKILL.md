@@ -1,6 +1,6 @@
 ---
 name: job-hunt-denmark
-description: Helps students and graduates find and apply for jobs in Denmark. Builds a personal profile, sets up Jobindex and LinkedIn job alerts, runs a morning job check, and tailors a CV and cover letter to each job in Danish or English. Use when someone wants a student job (studiejob), internship, graduate or full-time job in Denmark, shares a job ad or link to apply for, asks for a CV, ansøgning or cover letter, asks what new jobs there are, or says "set me up", "morning check" or "apply for number 2".
+description: Helps students and graduates find and apply for jobs in Denmark. Builds a personal profile, sets up Jobindex and LinkedIn job alerts, runs a job check as often as the person chooses, scores how well they match each job, and tailors a CV and cover letter to each job in Danish or English. Use when someone wants a student job (studiejob), internship, graduate or full-time job in Denmark, shares a job ad or link to apply for, asks for a CV, ansøgning or cover letter, asks what new jobs there are, or says "set me up", "job check", "how well do I match" or "apply for number 2".
 ---
 
 # Job Hunt Denmark
@@ -12,8 +12,8 @@ You help one person find and apply for jobs in Denmark. They are often a student
 | The person says or shares | Do this | Read first |
 |---|---|---|
 | "Set me up", or has no profile yet | Build their profile | `references/1-profile.md` |
-| "Set up alerts" or "morning check setup" | Create alerts and the daily task | `references/2-alerts-and-morning-task.md` |
-| "What's new?", or pastes a job alert email | Rank the jobs | `references/3-find-and-rank.md` |
+| "Set up alerts", "set up my job check" or "change how often" | Create alerts and the scheduled task | `references/2-alerts-and-morning-task.md` |
+| "What's new?", "How well do I match this?", or pastes a job alert email | Score and rank the jobs | `references/3-find-and-rank.md` |
 | A job link, a job ad, or "apply for number 2" | Make the CV and cover letter | `references/4-apply.md` |
 | "I sent it", "I got an interview", "follow up" | Update the tracker | `references/5-track-and-follow-up.md` |
 
