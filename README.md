@@ -5,9 +5,9 @@ An AI helper for students and graduates looking for a job in Denmark. It works i
 **What it does**
 
 1. Reads the CV you already have, asks you simple questions, and saves it all as a profile you can reuse
-2. Checks for new jobs as often as you choose: every morning, weekdays, twice a day or once a week
+2. Looks for new jobs every morning at 08:00: your LinkedIn and Jobindex alerts, plus other Danish job sites and company pages. You can choose another time
 3. Shows how well you match each job, from 0 to 100, with what fits and what is missing
-4. Makes a CV and cover letter for each job you choose, in Danish or English
+4. When you choose a job, changes your CV and writes a cover letter for it, ready to use, in Danish or English
 5. Keeps track of what you sent and when to follow up
 
 It never invents experience, and it never sends anything for you. You always read and send it yourself.
@@ -20,7 +20,7 @@ You need a paid ChatGPT or Claude account, and preferably a Gmail address.
 |---|---|
 | **1. Install it** | [I use ChatGPT](guides/chatgpt.md) or [I use Claude](guides/claude.md) |
 | **2. Build your profile** | Attach your old CV and write: **Set me up** |
-| **3. Turn on the job check** | Write: **Set up my job alerts and job check**, and choose how often |
+| **3. Turn on the job check** | Write: **Set up my job alerts and job check**. It runs every morning at 08:00 unless you choose something else |
 
 ## When you get new jobs (about 10 minutes)
 
@@ -37,7 +37,7 @@ Ready-made texts to copy: **[Prompts](prompts/README.md)**. Short versions also 
 
 | Write this | You get |
 |---|---|
-| Set me up | Your profile, and a general CV if you want one |
+| Set me up | Your profile |
 | What's new? | New jobs with your match, any time you ask |
 | How well do I match this job? | Your score, what fits and what is missing |
 | Change how often I get jobs | A new schedule |
