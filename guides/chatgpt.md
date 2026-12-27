@@ -37,6 +37,16 @@ Set me up
 
 Answer the questions. Save `my-profile.md` when you get it, and add it to the Project.
 
+**Optional: use your LinkedIn profile too.** Good if you have no CV, or if it is old. The LinkedIn app cannot do this, so use a browser:
+
+1. Go to [linkedin.com](https://www.linkedin.com) and sign in. On iPad or phone, use Safari or Chrome and ask for the **desktop website** in the browser menu.
+2. Tap **Me**, then **View profile**.
+3. Under your name, tap **Resources** (called **More** for some people).
+4. Tap **Save to PDF**.
+5. Attach the PDF to your chat, together with your old CV if you have one.
+
+Does not work? Take screenshots of your profile and attach them instead.
+
 ## 3. Turn on the job check
 
 1. **Optional:** go to **Settings > Apps** and connect **Gmail**, so the check can read your LinkedIn and Jobindex alert emails. Skip this if you do not want to use email.
