@@ -5,16 +5,19 @@ An AI helper for students and graduates looking for a job in Denmark. It works i
 **What it does**
 
 1. Reads the CV you already have, asks you simple questions, and saves it all as a profile you can reuse
-2. Looks for new jobs every morning at 08:00: your LinkedIn and Jobindex alerts, plus other Danish job sites and company pages. You can choose another time
+2. Looks for new jobs every morning at 08:00 and sends a notification to your phone. You can choose another time
 3. Shows how well you match each job, from 0 to 100, with what fits and what is missing
 4. When you choose a job, changes your CV and writes a cover letter for it, ready to use, in Danish or English
-5. Keeps track of what you sent and when to follow up
+5. Drafts an email to the employer when you need one
+6. Keeps track of what you sent and when to follow up
 
 It never invents experience, and it never sends anything for you. You always read and send it yourself.
 
 ## Get started (about 20 minutes, once)
 
-You need a paid ChatGPT or Claude account, and preferably a Gmail address.
+You need a paid ChatGPT or Claude account, and nothing else. Notifications are free and come from the ChatGPT or Claude app.
+
+**Email is optional.** If you connect Gmail, the helper can also read your job alert emails, which is how it finds LinkedIn jobs. You can start without it and add it later.
 
 | | |
 |---|---|
@@ -44,6 +47,7 @@ Ready-made texts to copy: **[Prompts](prompts/README.md)**. Short versions also 
 | Apply for this job | CV and cover letter |
 | I sent it | Updated application list |
 | Prepare me for the interview | Likely questions and practice |
+| Draft an email to the employer | A text you can copy and send yourself |
 | Write a follow-up | A short message to the employer |
 
 Danish works too: "Søg dette job", "Lav min profil", "Hvad er der af nye job?"
