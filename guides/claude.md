@@ -14,6 +14,10 @@ Easiest in a browser at [claude.ai](https://claude.ai), also on iPad.
 
 It is saved to your account, so it also works in the phone app.
 
+### Get a new version
+
+Download the ZIP again, remove the old skill and add the new one. If you have a scheduled job check, ask for a new task text and replace the old one. Your `my-profile.md` stays the same.
+
 ## 2. Build your profile
 
 Start a new chat, attach your old CV and write:

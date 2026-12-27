@@ -27,6 +27,10 @@ When I write job-hunt-denmark, follow the instructions in job-hunt-all-in-one.md
 
 Always start your job chats inside this Project.
 
+### Get a new version
+
+Download the ZIP again, remove the old plugin and add the new one. If you have a scheduled job check, ask for a new task text and replace the old one. Your `my-profile.md` stays the same.
+
 ## 2. Build your profile
 
 Start a chat, attach your old CV and write:
