@@ -21,6 +21,7 @@ You need a paid ChatGPT or Claude account, and nothing else. Notifications are f
 
 | | |
 |---|---|
+| **Before you start** | [What you need to have ready](guides/before-you-start.md) |
 | **1. Install it** | [I use ChatGPT](guides/chatgpt.md) or [I use Claude](guides/claude.md) |
 | **2. Build your profile** | Attach your old CV and write: **Use job-hunt-denmark. Set me up.** |
 | **3. Turn on the job check** | Write: **Use job-hunt-denmark. Set up my job alerts and job check.** It runs every morning at 08:00 unless you choose something else |
