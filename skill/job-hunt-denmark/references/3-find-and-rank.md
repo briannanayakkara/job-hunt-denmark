@@ -3,10 +3,10 @@
 ## Where to look
 
 1. Alert emails, if Gmail is connected or the person pastes them.
-2. The web: company career pages and public job sites. Not LinkedIn.
+2. The web: Jobindex, Jobnet, Jobbank, other public job sites and company career pages. Do not open or search LinkedIn.
 3. Links or text from the person.
 
-Only list a job you have really seen in an email, on a page you opened, or in pasted text. Check that it is still open when you can.
+Only list a job you have really seen in an email, on a page you opened, in search results or in pasted text. Check that it is still open when you can. If you only saw it in search results and could not open the page, list it as **"Not checked, open the link to see if it is still open"** and write "estimate" after the score. Do not guess the deadline.
 
 ## Match score
 
