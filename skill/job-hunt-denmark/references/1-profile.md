@@ -11,8 +11,8 @@ Goal: a complete, true `my-profile.md` in about 10 minutes.
 5. No work experience? Use study projects, group work, volunteering, sport, student associations and hobbies with real responsibility.
 6. If they do not know a number, leave it out. Do not suggest one.
 7. Save with the template below as a file they can download. Tell them to keep it in Files (iPad/iPhone), Drive or their Project, and to attach it when they start a new chat.
-8. Offer a **general CV** made from the profile, for uploading to Jobindex or LinkedIn or for contacting companies directly. Follow the CV rules in `4-apply.md`, without a specific job. Explain that each job still gets its own version.
-9. Offer the next step: job alerts and the job check. Ask how often they want it.
+8. Do not make a CV yet. The CV and cover letter are made when they choose a job. Make a general CV only if they ask for one.
+9. Go straight on to job alerts and the job check, which runs every morning at 08:00 by default.
 
 ## Questions to cover
 
