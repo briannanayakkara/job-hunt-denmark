@@ -19,7 +19,7 @@ It is saved to your account, so it also works in the phone app.
 Start a new chat, attach your old CV and write:
 
 ```text
-Set me up with job-hunt-denmark
+Use job-hunt-denmark. Set me up.
 ```
 
 Answer the questions. Save `my-profile.md` when you get it.
@@ -42,7 +42,7 @@ Does not work? Take screenshots of your profile and attach them instead.
 2. Write:
 
 ```text
-Set up my job alerts and job check with job-hunt-denmark
+Use job-hunt-denmark. Set up my job alerts and job check.
 ```
 
 3. Follow the steps. The check runs every morning at 08:00. Say so if you want another time. Claude can create the scheduled task for you, or you can paste the text under **Scheduled > New task**.
@@ -61,7 +61,7 @@ Set up my job alerts and job check with job-hunt-denmark
 **Backup way:** make a Project, add [job-hunt-all-in-one.md](../downloads/job-hunt-all-in-one.md) to its files, and write this in the Project instructions:
 
 ```text
-Follow the instructions in job-hunt-all-in-one.md. My facts are in my-profile.md.
+When I write job-hunt-denmark, follow the instructions in job-hunt-all-in-one.md. Follow them in every chat in this Project. My facts are in my-profile.md.
 ```
 
 All done? Go to [Prompts](../prompts/README.md) for texts to copy.

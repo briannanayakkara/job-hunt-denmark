@@ -22,7 +22,7 @@ Use the file with **chatgpt** in its name. The other ZIP is for Claude and gives
 4. Open the Project's instructions and paste:
 
 ```text
-Follow the instructions in job-hunt-all-in-one.md. My facts are in my-profile.md.
+When I write job-hunt-denmark, follow the instructions in job-hunt-all-in-one.md. Follow them in every chat in this Project. My facts are in my-profile.md.
 ```
 
 Always start your job chats inside this Project.
@@ -32,7 +32,7 @@ Always start your job chats inside this Project.
 Start a chat, attach your old CV and write:
 
 ```text
-Set me up
+Use job-hunt-denmark. Set me up.
 ```
 
 Answer the questions. Save `my-profile.md` when you get it, and add it to the Project.
@@ -53,7 +53,7 @@ Does not work? Take screenshots of your profile and attach them instead.
 2. Write:
 
 ```text
-Set up my job alerts and job check
+Use job-hunt-denmark. Set up my job alerts and job check.
 ```
 
 3. Follow the steps. The check runs every morning at 08:00. Say so if you want another time. At the end you get a text for a scheduled task. Create it from **Scheduled**.
@@ -68,7 +68,7 @@ The task cannot read files in your Project. That is why the text contains a shor
 |---|---|
 | "Plugin archive must contain..." | You picked the Claude file. Use `job-hunt-denmark-chatgpt.zip` |
 | It forgets the rules | Check that you are inside the Project, and write "Follow job-hunt-all-in-one.md" |
-| The task cannot read Gmail | Connect Gmail again, or paste the alert email into a chat and write "What's new?" |
+| The task cannot read Gmail | Connect Gmail again, or paste the alert email into a chat and write "Use job-hunt-denmark. What's new?" |
 | You get text and no Word file | Write "Make it as Word files with the script" |
 | No message with jobs | Open **Scheduled** and check that the task is active |
 
