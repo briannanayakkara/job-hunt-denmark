@@ -22,21 +22,21 @@ You need a paid ChatGPT or Claude account, and nothing else. Notifications are f
 | | |
 |---|---|
 | **1. Install it** | [I use ChatGPT](guides/chatgpt.md) or [I use Claude](guides/claude.md) |
-| **2. Build your profile** | Attach your old CV and write: **Set me up** |
-| **3. Turn on the job check** | Write: **Set up my job alerts and job check**. It runs every morning at 08:00 unless you choose something else |
+| **2. Build your profile** | Attach your old CV and write: **Use job-hunt-denmark. Set me up.** |
+| **3. Turn on the job check** | Write: **Use job-hunt-denmark. Set up my job alerts and job check.** It runs every morning at 08:00 unless you choose something else |
 
 ## When you get new jobs (about 10 minutes)
 
 1. Read the message, look at your match for each job, and pick one.
-2. Open a chat, attach `my-profile.md`, paste the job link or text and write: **Apply for this job**
+2. Open a chat, attach `my-profile.md`, paste the job link or text and write: **Use job-hunt-denmark. Apply for this job.**
 3. Read the CV and letter, fix what does not sound like you, and send them.
-4. Write: **I sent it**
+4. Write: **Use job-hunt-denmark. I sent it.**
 
 For LinkedIn jobs, copy the text of the ad into the chat. LinkedIn does not allow bots, so the AI does not open it.
 
 ## Things you can write
 
-Ready-made texts to copy: **[Prompts](prompts/README.md)**. Short versions also work:
+Ready-made texts to copy: **[Prompts](prompts/README.md)**. Short versions also work. Start with **Use job-hunt-denmark**, then write:
 
 | Write this | You get |
 |---|---|
