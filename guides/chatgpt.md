@@ -35,16 +35,16 @@ Set me up
 
 Answer the questions. Save `my-profile.md` when you get it, and add it to the Project.
 
-## 3. Turn on the morning check
+## 3. Turn on the job check
 
 1. Go to **Settings > Apps** and connect **Gmail**.
 2. Write:
 
 ```text
-Set up my job alerts and morning check
+Set up my job alerts and job check
 ```
 
-3. Follow the steps. At the end you get a text for a daily task. Create it from **Scheduled**.
+3. Follow the steps and choose how often you want new jobs: every morning, weekdays, twice a day or once a week. At the end you get a text for a scheduled task. Create it from **Scheduled**.
 4. Go to **Settings > Notifications** and choose **Push**, **Email** or both. For push on your phone, create the task in the phone app.
 5. Run it once to test it.
 
@@ -57,6 +57,6 @@ The task cannot read files in your Project. That is why the text contains a shor
 | It forgets the rules | Check that you are inside the Project, and write "Follow job-hunt-all-in-one.md" |
 | The task cannot read Gmail | Connect Gmail again, or paste the alert email into a chat and write "What's new?" |
 | You get text and no Word file | Write "Make it as Word files with the script" |
-| No morning message | Open **Scheduled** and check that the task is active |
+| No message with jobs | Open **Scheduled** and check that the task is active |
 
-All done? Go to [Prompts](../prompts/README.md) for texts to copy every day.
+All done? Go to [Prompts](../prompts/README.md) for texts to copy.

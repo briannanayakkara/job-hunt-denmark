@@ -1,6 +1,6 @@
 # Set up in Claude
 
-You need a paid plan (Pro or higher) for the morning check. Menu names can change a little.
+You need a paid plan (Pro or higher) for the automatic job check. Menu names can change a little.
 
 ## 1. Install the skill
 
@@ -26,16 +26,16 @@ Answer the questions. Save `my-profile.md` when you get it.
 
 **Tip:** make a Project called "Job hunt" and add `my-profile.md` to it. Then you do not need to attach it each time.
 
-## 3. Turn on the morning check
+## 3. Turn on the job check
 
 1. Connect Gmail under **Plugins** (or **Settings > Connectors**).
 2. Write:
 
 ```text
-Set up my job alerts and morning check with job-hunt-denmark
+Set up my job alerts and job check with job-hunt-denmark
 ```
 
-3. Follow the steps. Claude can create the daily task for you, or you can paste the text under **Scheduled > New task**.
+3. Follow the steps and choose how often you want new jobs: every morning, weekdays, twice a day or once a week. Claude can create the scheduled task for you, or you can paste the text under **Scheduled > New task**.
 4. In **Settings > Notifications**, turn on scheduled tasks and scheduled task emails.
 5. Run the task once to test it. You find every result under the task's **History**.
 
@@ -46,7 +46,7 @@ Set up my job alerts and morning check with job-hunt-denmark
 | The ZIP is refused | Download it again and do not unzip or rename it |
 | Claude does not use the skill | Start your message with "Use job-hunt-denmark" |
 | No upload option | Use the **Backup way** below |
-| No morning message | Look under **Scheduled**, open the task and check **History** and notifications |
+| No message with jobs | Look under **Scheduled**, open the task and check **History** and notifications |
 
 **Backup way:** make a Project, add [job-hunt-all-in-one.md](../downloads/job-hunt-all-in-one.md) to its files, and write this in the Project instructions:
 
@@ -54,4 +54,4 @@ Set up my job alerts and morning check with job-hunt-denmark
 Follow the instructions in job-hunt-all-in-one.md. My facts are in my-profile.md.
 ```
 
-All done? Go to [Prompts](../prompts/README.md) for texts to copy every day.
+All done? Go to [Prompts](../prompts/README.md) for texts to copy.
