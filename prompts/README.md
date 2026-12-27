@@ -2,6 +2,8 @@
 
 Tap the copy button on a box and paste it into ChatGPT or Claude. Install the helper first: [ChatGPT](../guides/chatgpt.md) or [Claude](../guides/claude.md).
 
+Always start with **Use job-hunt-denmark**, so the AI knows which skill to use.
+
 Attach `my-profile.md` to a new chat, unless it is already in your Project.
 
 ## Set up (once)
@@ -47,7 +49,7 @@ Use job-hunt-denmark. My profile is attached. Change my scheduled job check to (
 **Stop it:**
 
 ```text
-Stop my scheduled job check.
+Use job-hunt-denmark. Stop my scheduled job check.
 ```
 
 Then open **Scheduled** in the app and check that it is really off.
@@ -81,7 +83,7 @@ THE JOB AD:
 ### 7. Make it sound like me
 
 ```text
-The cover letter does not sound like me yet. Make it simpler and more personal. Keep every fact true. This is how I would say it:
+Use job-hunt-denmark. The cover letter does not sound like me yet. Make it simpler and more personal. Keep every fact true. This is how I would say it:
 (write or dictate a few sentences)
 ```
 
