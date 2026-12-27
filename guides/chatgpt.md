@@ -37,7 +37,7 @@ Answer the questions. Save `my-profile.md` when you get it, and add it to the Pr
 
 ## 3. Turn on the job check
 
-1. Go to **Settings > Apps** and connect **Gmail**.
+1. **Optional:** go to **Settings > Apps** and connect **Gmail**, so the check can read your LinkedIn and Jobindex alert emails. Skip this if you do not want to use email.
 2. Write:
 
 ```text
@@ -45,7 +45,7 @@ Set up my job alerts and job check
 ```
 
 3. Follow the steps. The check runs every morning at 08:00. Say so if you want another time. At the end you get a text for a scheduled task. Create it from **Scheduled**.
-4. Go to **Settings > Notifications** and choose **Push**, **Email** or both. For push on your phone, create the task in the phone app.
+4. Go to **Settings > Notifications** and choose **Push**. It is free. Add **Email** only if you also want an email. For push on your phone, create the task in the phone app.
 5. Run it once to test it.
 
 The task cannot read files in your Project. That is why the text contains a short description of you. If your profile changes, ask for a new task text.

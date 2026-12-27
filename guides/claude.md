@@ -28,7 +28,7 @@ Answer the questions. Save `my-profile.md` when you get it.
 
 ## 3. Turn on the job check
 
-1. Connect Gmail under **Plugins** (or **Settings > Connectors**).
+1. **Optional:** connect Gmail under **Plugins** (or **Settings > Connectors**), so the check can read your LinkedIn and Jobindex alert emails. Skip this if you do not want to use email.
 2. Write:
 
 ```text
@@ -36,7 +36,7 @@ Set up my job alerts and job check with job-hunt-denmark
 ```
 
 3. Follow the steps. The check runs every morning at 08:00. Say so if you want another time. Claude can create the scheduled task for you, or you can paste the text under **Scheduled > New task**.
-4. In **Settings > Notifications**, turn on scheduled tasks and scheduled task emails.
+4. In **Settings > Notifications**, turn on scheduled tasks. You then get a free notification in the app. Turn on scheduled task emails only if you also want an email.
 5. Run the task once to test it. You find every result under the task's **History**.
 
 ## If something does not work
