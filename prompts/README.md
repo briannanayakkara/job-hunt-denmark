@@ -26,18 +26,38 @@ Want LinkedIn jobs in the list too? Use this one:
 Use job-hunt-denmark. My profile is attached. Help me set up job alert emails from Jobindex and LinkedIn and connect my Gmail, one step at a time. Then set up my job check for every morning at 08:00.
 ```
 
-### 3. Change how often I get new jobs
+### 3. Choose when it runs
+
+Each run uses a little of your ChatGPT or Claude limit, so pick what suits you.
+
+**Only when I ask.** Skip prompt 2 and use prompt 4 when you want jobs. Nothing runs by itself.
+
+**On the days I choose:**
 
 ```text
-Use job-hunt-denmark. My profile is attached. I want new jobs (every morning / weekdays / twice a day / once a week) at (time). Give me the new text for my scheduled job check and tell me how to change it.
+Use job-hunt-denmark. My profile is attached. Set up my job check without email, only on (Monday and Thursday) at (08:00).
 ```
+
+**Change it later:**
+
+```text
+Use job-hunt-denmark. My profile is attached. Change my scheduled job check to (weekdays / twice a day / once a week) at (time). Give me the new text if you cannot change it yourself.
+```
+
+**Stop it:**
+
+```text
+Stop my scheduled job check.
+```
+
+Then open **Scheduled** in the app and check that it is really off.
 
 ## When you want to apply
 
 ### 4. See new jobs now
 
 ```text
-Use job-hunt-denmark. My profile is attached. What's new? Show the jobs from my alert emails with my match from 0 to 100. If you cannot read my email, I will paste them here.
+Use job-hunt-denmark. My profile is attached. What's new? Search the web for new jobs that fit me and show my match from 0 to 100. Read my job alert emails too if Gmail is connected. Do not create a scheduled task.
 ```
 
 ### 5. Check my match for one job
@@ -97,6 +117,19 @@ Use job-hunt-denmark. I have an interview. My profile, the job ad and the CV I s
 Use job-hunt-denmark. My profile is attached. Add this and give me the full new file, plus a new text for my scheduled job check:
 (write what is new)
 ```
+
+## Test that it works
+
+No CV needed. Download [Sara's profile](../examples/example-profile.md) (a made-up student), attach it to a new chat, and paste this with the text of the [example job ad](../examples/job-ad.md):
+
+```text
+Use job-hunt-denmark. My profile is attached. Apply for this job. Make a CV and a cover letter as Word files, and tell me what you changed and what I am missing.
+
+THE JOB AD:
+(paste the job ad here)
+```
+
+It works if you get a match score and two Word files, and it says Power BI is a weak point.
 
 ## På dansk
 
