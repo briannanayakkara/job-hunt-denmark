@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Rebuild downloads/ from skill/. Run: python build.py"""
+import json
 import zipfile
 from pathlib import Path
 
@@ -7,19 +8,34 @@ ROOT = Path(__file__).parent
 SKILL = ROOT / "skill" / "job-hunt-denmark"
 OUT = ROOT / "downloads"
 FENCE = "~~~~"
+PLUGIN = {
+    "name": "job-hunt-denmark",
+    "version": "1.0.0",  # Raise this when the skill changes
+    "description": "Find jobs in Denmark and make a CV and cover letter for each one.",
+    "skills": "./skills/",
+}
+
+
+def write_zip(name, contents):
+    with zipfile.ZipFile(OUT / name, "w", zipfile.ZIP_DEFLATED) as z:
+        for path, data in sorted(contents.items()):
+            # A fixed date keeps the ZIP identical when nothing has changed
+            info = zipfile.ZipInfo(path, (2026, 1, 1, 0, 0, 0))
+            info.compress_type = zipfile.ZIP_DEFLATED
+            info.external_attr = 0o644 << 16
+            z.writestr(info, data)
 
 
 def main():
     OUT.mkdir(exist_ok=True)
     files = sorted(p for p in SKILL.rglob("*") if p.is_file() and "__pycache__" not in p.parts)
 
-    with zipfile.ZipFile(OUT / "job-hunt-denmark.zip", "w", zipfile.ZIP_DEFLATED) as z:
-        for path in files:
-            # A fixed date keeps the ZIP identical when nothing has changed
-            info = zipfile.ZipInfo(path.relative_to(SKILL.parent).as_posix(), (2026, 1, 1, 0, 0, 0))
-            info.compress_type = zipfile.ZIP_DEFLATED
-            info.external_attr = 0o644 << 16
-            z.writestr(info, path.read_bytes())
+    # Claude: the skill folder. ChatGPT: the same skill inside a plugin.
+    skill = {p.relative_to(SKILL.parent).as_posix(): p.read_bytes() for p in files}
+    write_zip("job-hunt-denmark.zip", skill)
+    plugin = {f"skills/{name}": data for name, data in skill.items()}
+    plugin[".codex-plugin/plugin.json"] = json.dumps(PLUGIN, indent=2).encode()
+    write_zip("job-hunt-denmark-chatgpt.zip", plugin)
 
     main_text = (SKILL / "SKILL.md").read_text(encoding="utf-8").split("---\n", 2)[2].strip()
     parts = [
