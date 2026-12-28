@@ -26,6 +26,8 @@ You need a paid ChatGPT or Claude account, and nothing else. Notifications are f
 | **2. Build your profile** | Attach your old CV and write: **Use job-hunt-denmark. Set me up.** |
 | **3. Turn on the job check** | Write: **Use job-hunt-denmark. Set up my job alerts and job check.** It runs every morning at 08:00 unless you choose something else |
 
+**Already using it?** See [how to update to the new version](guides/update.md). You do not set up your profile again.
+
 ## When you get new jobs (about 10 minutes)
 
 1. Read the message, look at your match for each job, and pick one.
