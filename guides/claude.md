@@ -4,13 +4,28 @@ You need a paid plan (Pro or higher) for the automatic job check. Menu names can
 
 ## 1. Install the skill
 
-Easiest in a browser at [claude.ai](https://claude.ai), also on iPad.
+Easiest in a browser at [claude.ai](https://claude.ai), also on iPad. First open **Settings > Capabilities** and check that **Code execution and file creation** is on.
+
+### A. From the GitHub link (best, can update by itself)
+
+1. In Claude, open **Plugins** in the side menu (called **Customize** in some versions).
+2. Choose **Add**, then **Add marketplace**, then **Add from a repository**.
+3. Paste this link and confirm:
+
+```text
+https://github.com/briannanayakkara/job-hunt-denmark
+```
+
+4. Find **job-hunt-denmark** in the list and add it.
+5. Turn on **Sync automatically** for it, if you see that choice. Then you get new versions without doing anything.
+
+With automatic sync, Claude uses whatever is published in this repo. Leave it off if you want to choose yourself when to update.
+
+### B. With a ZIP file
 
 1. Download [job-hunt-denmark.zip](../downloads/job-hunt-denmark.zip) (tap **Download raw file**). Do not take the one with `chatgpt` in its name. **Do not unzip it.** If your device unzips it for you, download it again in another browser.
-2. In Claude, open **Settings > Capabilities** and check that **Code execution and file creation** is on.
-3. Open **Plugins** in the side menu (called **Customize** in some versions).
-4. Choose **Add**, then **Upload skill** or **Upload plugin**, and pick the ZIP.
-5. Check that `job-hunt-denmark` is turned on.
+2. Open **Plugins**, choose **Add**, then **Upload plugin** or **Upload skill**, and pick the ZIP.
+3. Check that `job-hunt-denmark` is turned on.
 
 It is saved to your account, so it also works in the phone app.
 
@@ -18,10 +33,10 @@ It is saved to your account, so it also works in the phone app.
 
 You do not start over. Your `my-profile.md` stays the same.
 
-1. Download the ZIP again (step 1 above).
-2. Remove the old skill and add the new one.
-3. Do you use a Project instead? Then only replace `job-hunt-all-in-one.md` in the Project with the [new file](../downloads/job-hunt-all-in-one.md).
-4. If you have a scheduled job check, use the [update prompt](../prompts/README.md#update-to-a-new-version).
+- **Installed from the link:** with **Sync automatically** on, you do nothing. If it is off, open the marketplace under **Plugins** and update or sync it.
+- **Installed with a ZIP:** remove the old skill once, then install with the link (A). Do not keep both.
+- **Using a Project:** replace `job-hunt-all-in-one.md` in the Project with the [new file](../downloads/job-hunt-all-in-one.md).
+- **Scheduled job check:** its text does not update by itself. Use the [update prompt](../prompts/README.md#update-to-a-new-version).
 
 ## 2. Build your profile
 
