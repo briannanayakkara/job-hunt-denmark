@@ -1,0 +1,1 @@
+{"name": "job-hunt-denmark", "owner": {"name": "Brian Nanayakkara"}, "plugins": [{"name": "job-hunt-denmark", "source": "./plugin/job-hunt-denmark", "description": "Find jobs in Denmark and make a CV and cover letter for each one."}]}
