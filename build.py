@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
-"""Rebuild downloads/ from skill/. Run: python build.py"""
+"""Rebuild downloads/ and plugin/ from skill/. Run: python build.py"""
 import json
+import shutil
 import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).parent
 SKILL = ROOT / "skill" / "job-hunt-denmark"
 OUT = ROOT / "downloads"
+PLUGIN_DIR = ROOT / "plugin" / "job-hunt-denmark"  # Claude installs this from GitHub
 FENCE = "~~~~"
 PLUGIN = {
     "name": "job-hunt-denmark",
@@ -14,6 +16,11 @@ PLUGIN = {
     "description": "Find jobs in Denmark and make a CV and cover letter for each one.",
     "skills": "./skills/",
 }
+
+
+def write_json(path, data):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(data) + "\n", encoding="utf-8")
 
 
 def write_zip(name, contents):
@@ -36,6 +43,23 @@ def main():
     plugin = {f"skills/{name}": data for name, data in skill.items()}
     plugin[".codex-plugin/plugin.json"] = json.dumps(PLUGIN, indent=2).encode()
     write_zip("job-hunt-denmark-chatgpt.zip", plugin)
+
+    shutil.rmtree(PLUGIN_DIR, ignore_errors=True)
+    for name, data in skill.items():
+        target = PLUGIN_DIR / "skills" / name
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes(data)
+    manifest = {k: v for k, v in PLUGIN.items() if k != "skills"}
+    write_json(PLUGIN_DIR / ".claude-plugin" / "plugin.json", manifest)
+    write_json(ROOT / ".claude-plugin" / "marketplace.json", {
+        "name": "job-hunt-denmark",
+        "owner": {"name": "Brian Nanayakkara"},
+        "plugins": [{
+            "name": PLUGIN["name"],
+            "source": "./plugin/job-hunt-denmark",
+            "description": PLUGIN["description"],
+        }],
+    })
 
     main_text = (SKILL / "SKILL.md").read_text(encoding="utf-8").split("---\n", 2)[2].strip()
     parts = [

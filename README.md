@@ -89,9 +89,10 @@ guides/      Setup for ChatGPT and Claude
 prompts/     Texts to copy and paste
 examples/    A made-up student, so you can see the result
 skill/       The source of the skill
-build.py     Rebuilds downloads/ after a change in skill/
+plugin/      A copy that Claude installs from the GitHub link
+build.py     Rebuilds downloads/ and plugin/ after a change in skill/
 ```
 
-Want to improve it? Edit the files in `skill/`, run `python build.py`, and commit.
+Want to improve it? Edit the files in `skill/`, raise the version in `build.py`, run `python build.py`, and commit.
 
 License: [MIT](LICENSE)
