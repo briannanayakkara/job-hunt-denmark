@@ -122,19 +122,11 @@ Use job-hunt-denmark. My profile is attached. Add this and give me the full new 
 
 ## Update to a new version
 
-You do not start over. Your `my-profile.md` and your application list stay the same.
-
-1. Get the new version:
-   - **Claude, installed from the GitHub link:** nothing to do if **Sync automatically** is on.
-   - **Claude with a ZIP:** [switch to the link](../guides/claude.md#get-a-new-version).
-   - **ChatGPT:** [swap the ZIP](../guides/chatgpt.md#get-a-new-version).
-2. Do you have a scheduled job check? Open a **new chat**, attach your profile and paste this:
+You do not start over. **First get the new version: [how to update](../guides/update.md).** Then, if you have a scheduled job check, open a **new chat**, attach your profile and paste this:
 
 ```text
 Use job-hunt-denmark. My profile is attached. I installed a new version of the skill. Do not set me up again and do not change my profile. Update my scheduled job check to the newest task text, and keep the same days, time and Gmail choice. If you cannot change the task yourself, give me the full new text to paste.
 ```
-
-3. Open **Scheduled** and check that there is only one job check.
 
 ## Test that it works
 
