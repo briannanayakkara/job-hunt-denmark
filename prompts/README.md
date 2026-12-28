@@ -120,6 +120,19 @@ Use job-hunt-denmark. My profile is attached. Add this and give me the full new 
 (write what is new)
 ```
 
+## Update to a new version
+
+You do not start over. Your `my-profile.md` and your application list stay the same.
+
+1. Install the new file: see "Get a new version" in the [ChatGPT](../guides/chatgpt.md#get-a-new-version) or [Claude](../guides/claude.md#get-a-new-version) guide.
+2. Do you have a scheduled job check? Open a **new chat**, attach your profile and paste this:
+
+```text
+Use job-hunt-denmark. My profile is attached. I installed a new version of the skill. Do not set me up again and do not change my profile. Update my scheduled job check to the newest task text, and keep the same days, time and Gmail choice. If you cannot change the task yourself, give me the full new text to paste.
+```
+
+3. Open **Scheduled** and check that there is only one job check.
+
 ## Test that it works
 
 No CV needed. Download [Sara's profile](../examples/example-profile.md) (a made-up student), attach it to a new chat, and paste this with the text of the [example job ad](../examples/job-ad.md):
