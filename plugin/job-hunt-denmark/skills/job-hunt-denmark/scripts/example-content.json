@@ -1,0 +1,68 @@
+{
+  "language": "en",
+  "job": { "company": "Nordlys Energi", "title": "Student Assistant, Finance" },
+  "person": {
+    "name": "Sara Example",
+    "city": "Copenhagen",
+    "phone": "+45 00 00 00 00",
+    "email": "sara@example.com",
+    "linkedin": "linkedin.com/in/example",
+    "photo": null
+  },
+  "cv": {
+    "tagline": "Economics student with daily Excel experience",
+    "profile": "Third-semester Economics student who likes getting numbers to add up. I use Excel every week in my studies and handle the daily cash report in my café job. I am looking for a student job of 15 hours a week where I can learn how a finance team works.",
+    "sections": [
+      {
+        "heading": "Education",
+        "items": [
+          {
+            "title": "BSc in Economics",
+            "dates": "2025 - 2028 (expected)",
+            "place": "Example University, Copenhagen",
+            "points": [
+              "Relevant courses: Accounting, Statistics, Microeconomics",
+              "Group project: built an Excel budget model for a local sports club, which the club now uses"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Experience",
+        "items": [
+          {
+            "title": "Barista and shift lead",
+            "dates": "08/2024 - now",
+            "place": "Café Example, Copenhagen",
+            "points": [
+              "Close the till and send the daily sales report to the owner",
+              "Train new colleagues and plan the weekend shifts for a team of 6"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Skills",
+        "lines": [
+          "Excel: strong (pivot tables, lookups, budget models)",
+          "Power BI: basic (one university course)",
+          "Languages: English (fluent), Danish (good), Spanish (basic)"
+        ]
+      }
+    ]
+  },
+  "letter": {
+    "recipient": "Nordlys Energi, att. Mette Example",
+    "date": "Copenhagen, 5 January 2027",
+    "headline": "A student who likes it when the numbers add up",
+    "greeting": "Dear Mette,",
+    "paragraphs": [
+      "Your ad says you need someone to help with month-end reports and keep the budget files in order. That is the part of my studies I enjoy most, and I would like to do it in a company that is building wind power in Denmark.",
+      "In a group project this autumn, I built an Excel budget model for a local sports club. The treasurer had three separate files that never matched. We put them into one, added simple checks, and the club still uses it.",
+      "In my café job I close the till and send the owner a sales report every day. When something does not match, I find out why before I go home. I also plan the weekend shifts for six people, so I am used to deadlines and to asking early when something is unclear.",
+      "I have only basic Power BI from one course, and I would be glad to learn more of it with you. As a colleague I am calm, curious and on time.",
+      "I can work 15 hours a week and start on 1 February."
+    ],
+    "closing": "I look forward to hearing from you."
+  }
+}
