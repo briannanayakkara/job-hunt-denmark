@@ -31,12 +31,7 @@ It is saved to your account, so it also works in the phone app.
 
 ### Get a new version
 
-You do not start over. Your `my-profile.md` stays the same.
-
-- **Installed from the link:** with **Sync automatically** on, you do nothing. If it is off, open the marketplace under **Plugins** and update or sync it.
-- **Installed with a ZIP:** remove the old skill once, then install with the link (A). Do not keep both.
-- **Using a Project:** replace `job-hunt-all-in-one.md` in the Project with the [new file](../downloads/job-hunt-all-in-one.md).
-- **Scheduled job check:** its text does not update by itself. Use the [update prompt](../prompts/README.md#update-to-a-new-version).
+You do not start over. See [how to update](update.md).
 
 ## 2. Build your profile
 

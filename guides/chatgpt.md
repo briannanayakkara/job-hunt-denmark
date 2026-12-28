@@ -29,12 +29,7 @@ Always start your job chats inside this Project.
 
 ### Get a new version
 
-You do not start over. Your `my-profile.md` stays the same.
-
-1. Download the ZIP again (step 1 above).
-2. Remove the old plugin and add the new one.
-3. Do you use a Project instead? Then only replace `job-hunt-all-in-one.md` in the Project with the [new file](../downloads/job-hunt-all-in-one.md).
-4. If you have a scheduled job check, use the [update prompt](../prompts/README.md#update-to-a-new-version).
+You do not start over. See [how to update](update.md).
 
 ## 2. Build your profile
 
