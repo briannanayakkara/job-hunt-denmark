@@ -124,7 +124,10 @@ Use job-hunt-denmark. My profile is attached. Add this and give me the full new 
 
 You do not start over. Your `my-profile.md` and your application list stay the same.
 
-1. Install the new file: see "Get a new version" in the [ChatGPT](../guides/chatgpt.md#get-a-new-version) or [Claude](../guides/claude.md#get-a-new-version) guide.
+1. Get the new version:
+   - **Claude, installed from the GitHub link:** nothing to do if **Sync automatically** is on.
+   - **Claude with a ZIP:** [switch to the link](../guides/claude.md#get-a-new-version).
+   - **ChatGPT:** [swap the ZIP](../guides/chatgpt.md#get-a-new-version).
 2. Do you have a scheduled job check? Open a **new chat**, attach your profile and paste this:
 
 ```text
